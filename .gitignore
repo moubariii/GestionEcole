@@ -1,0 +1,5 @@
+.env
+.env.*
+*.sql
+!/database/schema.sql
+*.zip

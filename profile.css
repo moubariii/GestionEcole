@@ -1,0 +1,164 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #F0EFF8;
+    color: #1e1b3a;
+    min-height: 100vh;
+}
+
+
+
+
+.profile-welcome {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #3C3489;
+    margin-bottom: 1.5rem;
+}
+
+
+.profile-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(83,74,183,0.10);
+    margin-bottom: 1.5rem;
+}
+
+.profile-field {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .7rem 0;
+    border-bottom: 1px solid #f0eeff;
+}
+
+.profile-field:last-child { border-bottom: none; }
+
+.profile-field-label {
+    font-size: .75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+    color: #8b85c1;
+    width: 90px;
+    flex-shrink: 0;
+}
+
+.profile-field-value {
+    font-size: .95rem;
+    color: #1e1b3a;
+    font-weight: 500;
+}
+
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    background: #534AB7;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: .6rem 1.4rem;
+    font-size: .9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+    text-decoration: none;
+}
+
+.btn-primary:hover { background: #3C3489; }
+.btn-primary:active { transform: scale(.97); }
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    background: transparent;
+    color: #534AB7;
+    border: 1.5px solid #534AB7;
+    border-radius: 8px;
+    padding: .55rem 1.3rem;
+    font-size: .9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+}
+
+.btn-secondary:hover {
+    background: #f0eeff;
+}
+
+
+.edit-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(83,74,183,0.10);
+    animation: slideDown .25s ease;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.edit-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #3C3489;
+    margin-bottom: 1.25rem;
+}
+
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: .78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: #8b85c1;
+    margin-bottom: .35rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: .65rem .9rem;
+    border: 1.5px solid #ddd8f8;
+    border-radius: 8px;
+    font-size: .95rem;
+    color: #1e1b3a;
+    background: #faf9ff;
+    transition: border-color .2s, box-shadow .2s;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #534AB7;
+    box-shadow: 0 0 0 3px rgba(83,74,183,0.12);
+    background: #fff;
+}
+
+
+.form-actions {
+    display: flex;
+    gap: .75rem;
+    margin-top: 1.5rem;
+}
+
+
+.alert {
+    border-radius: 8px;
+    padding: .75rem 1rem;
+    font-size: .9rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+.alert-success { background: #edfaf3; color: #1a7a4a; border-left: 4px solid #2ecc71; }
+.alert-error   { background: #fff0f0; color: #c0392b; border-left: 4px solid #e74c3c; }
